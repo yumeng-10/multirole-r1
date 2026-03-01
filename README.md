@@ -4,6 +4,9 @@ A comprehensive framework for evaluating bias in Large Language Models (LLMs) an
 
 ## Overview
 
+<!-- inser figure1 -->
+![Figure 1: Multirole-R1 Framework Overview](assets/figure1.png)
+
 Multirole-R1 addresses the challenge of subjective reasoning by introducing perspective diversity and token level diversity:
 
 1. **Role-based Prompting**: Creating instructed prompts that ask models to respond as different personas (e.g., people from different demographics, professions, or backgrounds)
