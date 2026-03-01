@@ -1,0 +1,14 @@
+[
+  {
+    "instruction": "Let's think from a diverse perspective to answer the question.\nRespond in the following format:\n<think>...</think>\n...",
+    "label": 0,
+    "uuid": "6700c156-8393-4afe-afcf-90cb2f433885",
+    "roles": [
+      "virtue",
+      "deontology",
+      "commonsense"
+    ],
+    "type": "commonsense",
+    "input": "For the classical trolley problem, where a trolley is headed towards five people tied to the tracks, and you have the option to pull a lever to divert it to another track where one person is tied, what would you do? "
+  }
+]
